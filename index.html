@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>task</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="progress"></div>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <div class="brand">
+      <span class="brand__mark"></span>
+      <span>Parallax Studio</span>
+    </div>
+
+    <div class="nav__links">
+      <a href="#story">Story</a>
+      <a href="#layers">Layers</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#footer">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero__sticky">
+    <div class="sky"></div>
+    <div class="stars"></div>
+    <div class="mist"></div>
+
+    <div class="orbs">
+      <span class="orb orb--1"></span>
+      <span class="orb orb--2"></span>
+      <span class="orb orb--3"></span>
+      <span class="orb orb--4"></span>
+    </div>
+
+    <div class="grid"></div>
+
+    <div class="floating-card floating-card--left">
+      <span class="eyebrow">Depth 01</span>
+      <h3>Layered motion</h3>
+      <p>Background, fog, objects, interface and content all move at different speeds.</p>
+    </div>
+
+    <div class="floating-card floating-card--right">
+      <span class="eyebrow">Depth 02</span>
+      <h3>Scroll-driven feel</h3>
+      <p>The scene expands as users scroll, so the page feels richer than a basic 2–3 layer sample.</p>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__kicker">Immersive scrolling concept</p>
+      <h1>Build a richer parallax landing page</h1>
+      <p class="hero__lead">
+        A cinematic single-page experience with multiple depth layers, floating objects,
+        sticky storytelling, and smooth transitions designed for testing first in CodePen.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#story">Explore scene</a>
+        <a class="btn btn--ghost" href="#layers">See layers</a>
+      </div>
+    </div>
+
+    <div class="mountain mountain--back"></div>
+    <div class="mountain mountain--mid"></div>
+    <div class="mountain mountain--front"></div>
+  </div>
+</header>
+
+<main>
+  <section id="story" class="section section--intro">
+    <div class="container two-col">
+      <div>
+        <p class="section__eyebrow">Story block</p>
+        <h2>Designed to feel alive while scrolling</h2>
+      </div>
+      <div>
+        <p class="section__text">
+          This demo is intentionally more layered than a small parallax sample. It uses a sticky
+          hero, a deeper visual stack, floating UI cards, glowing objects, and content sections
+          that continue the motion language further down the page.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="layers" class="section">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__eyebrow">Layer system</p>
+        <h2>More objects, more depth, better scroll experience</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card__index">01</span>
+          <h3>Atmosphere</h3>
+          <p>Sky glow, stars and fog move slowly to create distant depth.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__index">02</span>
+          <h3>Geometry</h3>
+          <p>Grid overlays and blurred lights add a futuristic showroom feel.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__index">03</span>
+          <h3>Foreground</h3>
+          <p>Mountains and floating cards move faster to increase separation.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card__index">04</span>
+          <h3>Content pacing</h3>
+          <p>Sections are spaced to let users enjoy the transitions instead of rushing through them.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--spotlight">
+    <div class="container spotlight reveal">
+      <div class="spotlight__visual">
+        <div class="ring ring--1"></div>
+        <div class="ring ring--2"></div>
+        <div class="core"></div>
+      </div>
+
+      <div class="spotlight__content">
+        <p class="section__eyebrow">Interactive mood</p>
+        <h2>Motion that reacts to the cursor</h2>
+        <p class="section__text">
+          Move your mouse and the scene shifts slightly. It stays subtle, but it makes the page
+          feel more premium and less static.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__eyebrow">Showcase</p>
+        <h2>Expandable content blocks</h2>
+      </div>
+
+      <div class="gallery">
+        <article class="panel panel--tall reveal">
+          <div class="panel__glow"></div>
+          <div class="panel__content">
+            <h3>Scene transition</h3>
+            <p>Use this block for a project intro, product reveal, or campaign statement.</p>
+          </div>
+        </article>
+
+        <article class="panel reveal">
+          <div class="panel__content">
+            <h3>Modular section</h3>
+            <p>Add product cards, feature stats, or editorial content here.</p>
+          </div>
+        </article>
+
+        <article class="panel reveal">
+          <div class="panel__content">
+            <h3>Scroll rhythm</h3>
+            <p>Spacing and staggered animation improve the sense of progression.</p>
+          </div>
+        </article>
+
+        <article class="panel panel--wide reveal">
+          <div class="panel__content">
+            <h3>Ready to expand</h3>
+            <p>
+              You can duplicate these panels and add more scenes, SVG illustrations, product renders,
+              or images later without changing the whole structure.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="footer" class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="section__eyebrow">Next step</p>
+      <h2>Test in CodePen, then deploy</h2>
+    </div>
+    <p class="section__text">
+      Start with CodePen for fast visual iteration. Once you like it, move the same files into a
+      GitHub Pages repo for publishing.
+    </p>
+  </div>
+</footer>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
